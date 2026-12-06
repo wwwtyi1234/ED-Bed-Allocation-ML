@@ -9,7 +9,7 @@ Emergency department (ED) overcrowding and prolonged inpatient boarding times ar
 
 本研究針對急診室壅塞與住院床位調度問題，建構一套基於機器學習的預測架構，結合臨床檢傷分級（TTAS 五級檢傷邏輯）與即時急診營運指標，預測病患住院需求與急診滯留時間（Boarding Time），以協助醫院管理者提前進行床位預排與資源優化。
 
-- **Author:** I-Shun Chiu (邱奕勳)
+- **Author:** I-Shun Chiu (邱奕舜)
 - **Affiliation:** Department of Artificial Intelligence and Healthcare Applications, MacKay Junior College of Medicine, Nursing, and Management (馬偕醫護管理專科學校 人工智慧暨醫療應用科)
 - **Contact:** wwwtyi1234@gmail.com
 
